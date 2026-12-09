@@ -1,0 +1,95 @@
+=================================================================
+NETTOYAGE GLOBAL DU DATASET CIC-IDS-2018
+=================================================================
+
+1. CHARGEMENT DU DATASET
+Lignes initiales : 1,048,575
+Colonnes initiales : 80
+
+2. NETTOYAGE DES NOMS
+
+3. VALIDATION DES LABELS
+Labels valides.
+Label
+Benign            667626
+FTP-BruteForce    193360
+SSH-Bruteforce    187589
+Name: count, dtype: Int64
+
+4. VALIDATION DU TIMESTAMP
+Dates non interprétables : 0
+
+5. TRAITEMENT DES VALEURS INFINIES
+Valeurs infinies détectées : 5371
+Flow Byts/s : 1547 valeurs remplacées par NaN
+Flow Pkts/s : 3824 valeurs remplacées par NaN
+
+6. VERIFICATION DES DUREES NEGATIVES
+Flow Duration : 5 valeurs négatives
+Flow IAT Mean : 5 valeurs négatives
+Flow IAT Max : 2 valeurs négatives
+Flow IAT Min : 5 valeurs négatives
+Fwd IAT Tot : 5 valeurs négatives
+Fwd IAT Mean : 5 valeurs négatives
+Fwd IAT Max : 2 valeurs négatives
+Fwd IAT Min : 5 valeurs négatives
+Lignes supprimées : 5
+
+7. VERIFICATION DES VALEURS NEGATIVES
+Init Fwd Win Byts : 219261 valeurs -1 remplacées par NaN
+Init Bwd Win Byts : 347365 valeurs -1 remplacées par NaN
+
+8. SUPPRESSION DES COLONNES CONSTANTES
+Colonne constante supprimée : Bwd PSH Flags
+Colonne constante supprimée : Fwd URG Flags
+Colonne constante supprimée : Bwd URG Flags
+Colonne constante supprimée : CWE Flag Count
+Colonne constante supprimée : Fwd Byts/b Avg
+Colonne constante supprimée : Fwd Pkts/b Avg
+Colonne constante supprimée : Fwd Blk Rate Avg
+Colonne constante supprimée : Bwd Byts/b Avg
+Colonne constante supprimée : Bwd Pkts/b Avg
+Colonne constante supprimée : Bwd Blk Rate Avg
+Total supprimé : 10
+
+9. SUPPRESSION DES COLONNES STRICTEMENT IDENTIQUES
+Colonne supprimée : SYN Flag Cnt | Identique à : Fwd PSH Flags
+Colonne supprimée : Fwd Seg Size Avg | Identique à : Fwd Pkt Len Mean
+Colonne supprimée : Subflow Fwd Pkts | Identique à : Tot Fwd Pkts
+Colonne supprimée : Subflow Fwd Byts | Identique à : TotLen Fwd Pkts
+Colonne supprimée : Subflow Bwd Pkts | Identique à : Tot Bwd Pkts
+Colonne supprimée : Subflow Bwd Byts | Identique à : TotLen Bwd Pkts
+Total supprimé : 6
+
+10. CONTROLE DES DOUBLONS DE LIGNES
+Occurrences supplémentaires dupliquées : 225628
+Les doublons de lignes sont conservés.
+
+11. ANALYSE DES VALEURS MANQUANTES
+Flow Byts/s : 3824
+Flow Pkts/s : 3824
+Init Fwd Win Byts : 219261
+Init Bwd Win Byts : 347365
+Total des valeurs manquantes : 574274
+Lignes concernées : 347427
+Aucune imputation globale effectuée.
+
+12. VALIDATION FINALE
+Dimensions initiales : 1,048,575 x 80
+Dimensions finales : 1,048,570 x 64
+Lignes supprimées : 5
+Colonnes supprimées : 16
+Valeurs manquantes : 574,274
+Infinis restants : 0
+
+Distribution finale des classes :
+Label
+Benign            667621
+FTP-BruteForce    193360
+SSH-Bruteforce    187589
+Name: count, dtype: Int64
+
+VALIDATION STRUCTURELLE REUSSIE
+Les valeurs manquantes sont conservées pour le traitement local.
+
+13. EXPORT DES RESULTATS

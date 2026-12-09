@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Dataset original
+dataset/
+*.csv
+
+# Fichiers temporaires
+*.log
+.DS_Store
+.vscode/
+
+# Données intermédiaires et modèles volumineux
+results/experiment_B/preprocessed/
+results/experiment_B/intermediate/
+results/experiment_B/federated/global_model.pt
+
+# Secrets
+.env
+.env.*
+!.env.example

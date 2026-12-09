@@ -1,0 +1,9 @@
+                precision    recall  f1-score   support
+
+        Benign       1.00      1.00      1.00     23302
+FTP-BruteForce       1.00      1.00      1.00     27019
+SSH-Bruteforce       1.00      1.00      1.00     27068
+
+      accuracy                           1.00     77389
+     macro avg       1.00      1.00      1.00     77389
+  weighted avg       1.00      1.00      1.00     77389
